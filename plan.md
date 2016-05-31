@@ -18,7 +18,9 @@
 
 ### Other
 
-- [ ] Layer Visibility
+- [ ] UnsupportedLayer
+- [ ] LayersArray
+- [ ] LayerVisibility
 - [ ] DefinitionExpression
 - [ ] Time
 - [ ] Popup
