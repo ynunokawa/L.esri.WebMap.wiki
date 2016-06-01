@@ -1,16 +1,17 @@
 ### Layer
 
-- [ ] FeatureCollection
-- [ ] CSVLayer
-- [ ] KMLLayer
-- [ ] GeoRSSLayer
+- [x] FeatureCollection
 - [ ] OGC
 
 ### Renderer
 
-- [ ] Heatmap
-- [ ] ClassBreaks
-- [ ] UniqueValue
+- [ ] MarkerSymbol
+- [ ] LineSymbol
+- [ ] FillSymbol
+- [x] Heatmap
+- [x] ClassBreaks
+- [x] UniqueValue
+- [ ] VisualVariables
 - [ ] Size
 - [ ] Color
 - [ ] Opacity
