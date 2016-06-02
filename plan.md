@@ -17,7 +17,6 @@
 - [ ] Opacity
 - [ ] Rotation
 - [ ] Label
-#5
 
 ### Other
 
