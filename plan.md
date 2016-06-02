@@ -12,6 +12,9 @@
 - [x] ClassBreaks
 - [x] UniqueValue
 - [ ] VisualVariables
+    - [x] Size (Point)
+    - [ ] Size (Line)
+    - [ ] Size (Polygon)
     - [x] UniqueValue + Size
     - [ ] ClassBreaks + Color
     - [x] ClassBreaks + Size
