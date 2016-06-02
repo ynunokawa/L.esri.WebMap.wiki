@@ -16,16 +16,16 @@
 - [ ] Color
 - [ ] Opacity
 - [ ] Rotation
-- [ ] Label
+- [ ] Label #5
 
 ### Other
 
 - [ ] UnsupportedLayer
 - [x] LayersArray
 - [ ] LayerVisibility
-- [ ] DefinitionExpression
+- [x] DefinitionExpression
 - [ ] Time
-- [ ] Popup
+- [x] Popup
 - [ ] Legend
 - [ ] LayerList
 - [ ] Bookmark
