@@ -12,6 +12,10 @@
 - [x] ClassBreaks
 - [x] UniqueValue
 - [ ] VisualVariables
+    - [x] UniqueValue + Size
+    - [ ] ClassBreaks + Color
+    - [ ] ClassBreaks + Size
+    - [ ] Size + Color
 - [ ] Size
 - [ ] Color
 - [ ] Opacity
