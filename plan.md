@@ -16,7 +16,8 @@
 - [ ] Color
 - [ ] Opacity
 - [ ] Rotation
-- [ ] Label #5
+- [ ] Label
+#5
 
 ### Other
 
