@@ -5,20 +5,17 @@
 
 ### Renderer
 
-- [ ] MarkerSymbol
-- [ ] LineSymbol
-- [ ] FillSymbol
+- [x] MarkerSymbol
+- [x] LineSymbol
+- [x] FillSymbol
 - [x] Heatmap
 - [x] ClassBreaks
 - [x] UniqueValue
 - [ ] VisualVariables
     - [x] UniqueValue + Size
     - [ ] ClassBreaks + Color
-    - [ ] ClassBreaks + Size
+    - [x] ClassBreaks + Size
     - [ ] Size + Color
-- [ ] Size
-- [ ] Color
-- [ ] Opacity
 - [ ] Rotation
 - [ ] Label
 
