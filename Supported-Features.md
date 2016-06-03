@@ -26,6 +26,7 @@
 
 - [ ] UnsupportedLayer
 - [x] LayersArray
+- [ ] LayerOpacity
 - [ ] LayerVisibility
 - [x] DefinitionExpression
 - [ ] Time
