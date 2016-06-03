@@ -17,7 +17,6 @@
     - [ ] Size (Polygon)
     - [x] Color
     - [x] UniqueValue + Size
-    - [ ] ClassBreaks + Color
     - [x] ClassBreaks + Size
     - [ ] Size + Color
 - [ ] Rotation
