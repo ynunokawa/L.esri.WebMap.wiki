@@ -13,7 +13,7 @@
 - [x] UniqueValue
 - [ ] VisualVariables
     - [x] Size (Point)
-    - [ ] Size (Line)
+    - [x] Size (Line)
     - [ ] Size (Polygon)
     - [x] Color
     - [x] UniqueValue + Size
