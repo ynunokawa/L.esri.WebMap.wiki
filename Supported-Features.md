@@ -18,7 +18,7 @@
     - [x] Color
     - [x] UniqueValue + Size
     - [x] ClassBreaks + Size
-    - [ ] Size + Color
+    - [x] Size + Color
 - [ ] Rotation
 - [ ] Label
 
