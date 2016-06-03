@@ -15,6 +15,7 @@
     - [x] Size (Point)
     - [ ] Size (Line)
     - [ ] Size (Polygon)
+    - [x] Color
     - [x] UniqueValue + Size
     - [ ] ClassBreaks + Color
     - [x] ClassBreaks + Size
