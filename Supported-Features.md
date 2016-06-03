@@ -22,10 +22,19 @@
 - [ ] Rotation
 - [ ] Label
 
+### Properties
+
+- [x] Map Title
+- [x] LayersArray
+
+### Events
+
+- [x] Load Map
+- [x] Load Metadata
+
 ### Other
 
 - [ ] UnsupportedLayer
-- [x] LayersArray
 - [ ] LayerOpacity
 - [ ] LayerVisibility
 - [x] DefinitionExpression
