@@ -24,6 +24,7 @@
     - [x] UniqueValue + Size
     - [x] ClassBreaks + Size
     - [x] Size + Color
+- [ ] Blend
 - [ ] Rotation
 - [x] Label (Point)
 - [x] Label (Line)
