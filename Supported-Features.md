@@ -27,7 +27,7 @@
 - [ ] Blend
 - [ ] Rotation
 - [x] Label (Point)
-- [x] Label (Line)
+- [　] Label (Line)
 - [x] Label (Polygon)
 
 ### Properties
