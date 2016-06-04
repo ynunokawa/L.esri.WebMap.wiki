@@ -1,7 +1,11 @@
 ### Layer
 
 - [x] FeatureCollection
-- [ ] OGC
+- [x] FeatureLayer
+- [x] ArcGISImageServiceLayer
+- [x] ArcGISMapServiceLayer
+- [x] ArcGISImageServiceLayer
+- [ ] ArcGISTiledMapServiceLayer
 
 ### Renderer
 
@@ -20,7 +24,9 @@
     - [x] ClassBreaks + Size
     - [x] Size + Color
 - [ ] Rotation
-- [ ] Label
+- [x] Label (Point)
+- [x] Label (Line)
+- [x] Label (Polygon)
 
 ### Properties
 
