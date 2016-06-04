@@ -45,6 +45,7 @@
 - [ ] Legend
 - [ ] LayerList
 - [ ] Bookmark
+- [ ] TimeSlider
 
 ### Other
 
@@ -53,4 +54,7 @@
 - [ ] LayerVisibility
 - [x] DefinitionExpression
 - [ ] Time
-- [x] Popup
+- [ ] Popup
+    - [x] Title
+    - [x] Attributes
+    - [ ] Media
