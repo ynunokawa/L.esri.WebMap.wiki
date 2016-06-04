@@ -38,6 +38,12 @@
 - [x] Load Map
 - [x] Load Metadata
 
+### Widgets (Plugins)
+
+- [ ] Legend
+- [ ] LayerList
+- [ ] Bookmark
+
 ### Other
 
 - [ ] UnsupportedLayer
@@ -46,6 +52,3 @@
 - [x] DefinitionExpression
 - [ ] Time
 - [x] Popup
-- [ ] Legend
-- [ ] LayerList
-- [ ] Bookmark
