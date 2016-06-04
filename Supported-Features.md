@@ -42,13 +42,6 @@
 - [x] Load Map
 - [x] Load Metadata
 
-### Widgets (Plugins)
-
-- [ ] Legend
-- [ ] LayerList
-- [ ] Bookmark
-- [ ] TimeSlider
-
 ### Other
 
 - [ ] UnsupportedLayer
