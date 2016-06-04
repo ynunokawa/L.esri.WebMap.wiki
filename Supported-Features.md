@@ -32,8 +32,10 @@
 
 ### Properties
 
-- [x] Map Title
-- [x] LayersArray
+- [x] Title
+- [x] AllLayers
+- [ ] Bookmarks
+- [ ] PortalItem
 
 ### Events
 
