@@ -6,6 +6,7 @@
 - [x] ArcGISMapServiceLayer
 - [x] ArcGISImageServiceLayer
 - [x] ArcGISTiledMapServiceLayer
+- [ ] WebTiledLayer
 - [ ] OGC
 
 ### Renderer
