@@ -1,7 +1,7 @@
 ## Legend for layer types
 
 | Layer type | Value (in WebMap JSON) | Value (in L.esri.WebMap) | Class |
-|:-----------|:------------:|:------------:|:------------:|
+|:---------------|:----------------:|:----------------:|:----------------:|
 | Basemap Layer | `'---'` | `'BL'` | `L.TiledMapLayer` or `L.tileLayer` |
 | Feature Collection | `'ArcGISFeatureLayer'` | `'FC'` | `L.FeatureGroup` |
 | ArcGIS Feature Layer | `'ArcGISFeatureLayer'` | `'FL'` | `L.esri.FeatureLayer` |
