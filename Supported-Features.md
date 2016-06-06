@@ -27,9 +27,11 @@
     - [x] Size + Color
 - [ ] Blend
 - [ ] Rotation
-- [x] Label (Point)
-- [　] Label (Line)
-- [x] Label (Polygon)
+- [ ] Label
+    - [x] Point
+    - [ ] Line
+    - [x] Polygon
+    - [ ] Dynamicaly reposition
 
 ### Properties
 
