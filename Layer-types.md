@@ -1,4 +1,4 @@
-## Legend for layer types
+### Legend for layer types
 
 | Layer type | Value (in WebMap JSON) | Value (in L.esri.WebMap) | Class |
 |:---------------|:----------------:|:----------------:|:----------------:|
