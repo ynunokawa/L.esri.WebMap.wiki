@@ -36,7 +36,7 @@
     - [x] Point
     - [ ] Line
     - [x] Polygon
-    - [ ] Dynamicaly reposition
+    - [ ] Dynamically reposition
 
 ### Properties
 
