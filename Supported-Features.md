@@ -62,7 +62,7 @@
 
 ### Other
 
-- [ ] UnsupportedLayer
+- [x] UnsupportedLayer
 - [ ] LayerOpacity
 - [x] LayerVisibility
 - [x] DefinitionExpression
