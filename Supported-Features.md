@@ -16,8 +16,17 @@
 
 ### Renderer
 
-- [x] MarkerSymbol
-- [x] LineSymbol
+- [ ] MarkerSymbol
+    - [x] Circle (Simple)
+    - [ ] Cross (Simple)
+    - [ ] Diamond (Simple)
+    - [ ] Path (Simple)
+    - [ ] Square (Simple)
+    - [ ] X (Simple)
+    - [x] Picture
+- [ ] LineSymbol
+    - [x] Solid (Simple)
+    - [ ] Dash (Simple)
 - [x] FillSymbol
 - [x] Heatmap
 - [x] ClassBreaks
