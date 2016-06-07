@@ -3,12 +3,12 @@
 | Layer type | Value (in WebMap JSON) | Value (in L.esri.WebMap) | Class |
 |:---------------|:----------------:|:----------------:|:----------------:|
 | Basemap Layer | `'ArcGISTiledMapServiceLayer'` | `'TML'` | `L.esri.TiledMapLayer` |
-|  | `'OpenStreetMap'`<br>or<br>`'WebTiledLayer'` | `'TL'` | `L.tileLayer` |
+|  | `'OpenStreetMap'`<br>or<br>`'WebTiledLayer'` | `'TL'` | `L.TileLayer` |
 | Feature Collection | `'ArcGISFeatureLayer'` | `'FC'` | `L.FeatureGroup` |
 | ArcGIS Feature Layer | `'ArcGISFeatureLayer'` | `'FL'` | `L.esri.FeatureLayer` |
-| ArcGIS Feature Layer with Label | `'ArcGISFeatureLayer'` | `'FL'` | `L.LayerGroup` |
+| ArcGIS Feature Layer with Label | `'ArcGISFeatureLayer'` | `'FL'` | `L.LayerGroup([L.esri.FeatureLayer, L.FeatureGroup])` |
 | ArcGIS Image Service Layer | `'ArcGISImageServiceLayer'` | `'IML'` | `L.esri.ImageMapLayer` |
 | ArcGIS Map Service Layer | `'ArcGISMapServiceLayer'` | `'DML'` | `L.esri.DynamicMapLayer` |
 | ArcGIS Tiled Map Service Layer | `'ArcGISTiledMapServiceLayer'` | `'TML'` | `L.esri.TiledMapLayer` |
 | Heatmap Layer | `'ArcGISFeatureLayer'` | `'HL'` | `L.esri.Heat.heatmapFeatureLayer` |
-| Web Tiled Layer | `'WebTiledLayer'` | `'TL'` | `L.tileLayer` |
+| Web Tiled Layer | `'WebTiledLayer'` | `'TL'` | `L.TileLayer` |
