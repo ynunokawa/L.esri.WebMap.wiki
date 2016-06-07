@@ -1,6 +1,9 @@
 ### Layer
 
-- [x] FeatureCollection
+- [ ] FeatureCollection
+    - [x] Point
+    - [ ] Line
+    - [ ] Polygon
 - [x] FeatureLayer
 - [x] ArcGISImageServiceLayer
 - [x] ArcGISMapServiceLayer
