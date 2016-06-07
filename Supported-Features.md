@@ -28,7 +28,7 @@
     - [x] Solid (Simple)
     - [ ] Dash (Simple)
 - [x] FillSymbol
-- [x] Heatmap (There is a subtle differences in rendering between Leaflet.heat and esri/renderers/HeatmapRenderer)
+- [x] Heatmap (There is a subtle differences in rendering between Leaflet.heat and esri/renderers/HeatmapRenderer.)
 - [x] ClassBreaks
 - [x] UniqueValue
 - [ ] VisualVariables
