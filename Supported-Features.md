@@ -10,6 +10,7 @@
 - [x] ArcGISImageServiceLayer
 - [x] ArcGISTiledMapServiceLayer
 - [x] WebTiledLayer
+- [ ] VectorTileLayer
 - [ ] Bing
 - [x] OpenStreetMap
 - [ ] OGC
