@@ -42,8 +42,8 @@
 
 - [x] Title
 - [x] AllLayers
-- [ ] Bookmarks
-- [ ] PortalItem
+- [x] Bookmarks
+- [x] PortalItem
 
 ### Events
 
