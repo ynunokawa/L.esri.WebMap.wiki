@@ -9,9 +9,9 @@
 - [x] ArcGISMapServiceLayer
 - [x] ArcGISImageServiceLayer
 - [x] ArcGISTiledMapServiceLayer
-- [ ] WebTiledLayer
+- [x] WebTiledLayer
 - [ ] Bing
-- [ ] OpenStreetMap
+- [x] OpenStreetMap
 - [ ] OGC
 
 ### Renderer
