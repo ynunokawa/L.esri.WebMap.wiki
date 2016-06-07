@@ -54,7 +54,7 @@
 
 - [ ] UnsupportedLayer
 - [ ] LayerOpacity
-- [ ] LayerVisibility
+- [x] LayerVisibility
 - [x] DefinitionExpression
 - [ ] Time
 - [ ] Popup
