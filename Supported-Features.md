@@ -37,6 +37,7 @@
     - [ ] Line
     - [x] Polygon
     - [ ] Dynamically reposition
+    - [ ] Styling
 
 ### Properties
 
