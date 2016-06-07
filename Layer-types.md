@@ -6,6 +6,7 @@
 |  | `'OpenStreetMap'`<br>or<br>`'WebTiledLayer'` | `'TL'` | `L.tileLayer` |
 | Feature Collection | `'ArcGISFeatureLayer'` | `'FC'` | `L.FeatureGroup` |
 | ArcGIS Feature Layer | `'ArcGISFeatureLayer'` | `'FL'` | `L.esri.FeatureLayer` |
+| ArcGIS Feature Layer with Label | `'ArcGISFeatureLayer'` | `'FL'` | `L.LayerGroup` |
 | ArcGIS Image Service Layer | `'ArcGISImageServiceLayer'` | `'IML'` | `L.esri.ImageMapLayer` |
 | ArcGIS Map Service Layer | `'ArcGISMapServiceLayer'` | `'DML'` | `L.esri.DynamicMapLayer` |
 | ArcGIS Tiled Map Service Layer | `'ArcGISTiledMapServiceLayer'` | `'TML'` | `L.esri.TiledMapLayer` |
