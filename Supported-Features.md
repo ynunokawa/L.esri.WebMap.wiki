@@ -73,3 +73,4 @@
     - [x] Title
     - [x] Attributes
     - [ ] Media
+- [ ] Token
