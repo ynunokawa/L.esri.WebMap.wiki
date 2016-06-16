@@ -72,4 +72,6 @@
     - [x] Title
     - [x] Attributes
     - [ ] Media
+    - [ ] Attachments
+    - [ ] Date (UNIX -> UTC)
 - [ ] Token
