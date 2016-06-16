@@ -48,7 +48,6 @@
     - [x] Polygon
     - [ ] Dynamically reposition
     - [ ] Styling
-- [ ] Load drawingInfo from Feature Server and Rendering (relating to [#17](https://github.com/ynunokawa/L.esri.WebMap/issues/17))
 
 ### Properties
 
