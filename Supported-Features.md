@@ -65,7 +65,9 @@
 
 - [x] UnsupportedLayer (You can see it in a console only.)
 - [ ] LayerOpacity
-- [x] LayerVisibility
+- [ ] LayerVisibility
+    - [x] ON/OFF
+    - [ ] Scale
 - [x] DefinitionExpression
 - [ ] Time
 - [ ] Popup
