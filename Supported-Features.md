@@ -1,19 +1,24 @@
-### Layer
+### operationalLayers
 
-- [ ] FeatureCollection
-    - [x] Point
-    - [ ] Line
-    - [ ] Polygon
-- [x] FeatureLayer
+- [ ] ArcGISImageServiceVectorLayer
+- [ ] CSV
+- [ ] ArcGISFeatureLayer
+    - [x] FeatureService
+    - [ ] FeatureCollection
+        - [x] Point
+        - [ ] Line
+        - [ ] Polygon
+- [ ] GeoRSS
 - [x] ArcGISImageServiceLayer
+- [ ] KML
 - [x] ArcGISMapServiceLayer
-- [x] ArcGISImageServiceLayer
-- [x] ArcGISTiledMapServiceLayer
+- [ ] WMS
+- [ ] WMTS
 - [x] WebTiledLayer
 - [ ] VectorTileLayer
-- [ ] Bing
-- [x] OpenStreetMap
-- [ ] OGC
+- [ ] ArcGISStreamLayer
+- [ ] ArcGISTiledImageServiceLayer
+- [x] ArcGISTiledMapServiceLayer
 
 ### Renderer
 
@@ -72,8 +77,11 @@
 - [ ] Time
 - [ ] Popup
     - [x] Title
-    - [x] Attributes
+    - [x] Field
+    - [x] Field Visibility
     - [ ] Media
     - [ ] Attachments
     - [ ] Date (UNIX -> UTC)
+- [ ] Table
+- [ ] Time Slider
 - [ ] Token
