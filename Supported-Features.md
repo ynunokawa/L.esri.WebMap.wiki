@@ -26,6 +26,7 @@ The detail of ArcGIS web map spec is [here](https://developers.arcgis.com/web-ma
 
 - [ ] Predominance
 - [x] Heatmap (There is a subtle differences in rendering between Leaflet.heat and esri/renderers/HeatmapRenderer.)
+    - using [Esri Leaflet Heatmap Feature Layer](https://github.com/Esri/esri-leaflet-heatmap-feature-layer) and [Leaflet.heat](https://github.com/Leaflet/Leaflet.heat)
 - [ ] Temporal
 - [ ] Rotation
 - [ ] Label
@@ -39,6 +40,7 @@ The detail of ArcGIS web map spec is [here](https://developers.arcgis.com/web-ma
 
 - [ ] MarkerSymbol
     - [x] Circle (Simple)
+        - using [Leaflet.VectorIcon](https://github.com/muxlab/Leaflet.VectorIcon)
     - [ ] Cross (Simple)
     - [ ] Diamond (Simple)
     - [ ] Path (Simple)
