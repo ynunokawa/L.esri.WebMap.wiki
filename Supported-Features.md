@@ -1,4 +1,4 @@
-The detail of ArcGIS web map spec is [here](https://developers.arcgis.com/web-map-specification/)!
+The detail of ArcGIS web map spec is [here](https://developers.arcgis.com/web-map-specification/) :page_facing_up: 
 
 ### Operational Layers
 
