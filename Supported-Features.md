@@ -35,7 +35,7 @@ The detail of ArcGIS web map spec is [here](https://developers.arcgis.com/web-ma
     - [ ] Dynamically reposition
     - [ ] Styling
 
-##### Candidate to replace with Esri Leaflet Renderers (see [#34](https://github.com/ynunokawa/L.esri.WebMap/issues/34))
+##### The below will be replaced with Esri Leaflet Renderers (see [#34](https://github.com/ynunokawa/L.esri.WebMap/issues/34))
 
 - [ ] MarkerSymbol
     - [x] Circle (Simple)
