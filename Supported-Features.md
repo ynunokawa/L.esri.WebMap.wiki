@@ -1,3 +1,5 @@
+The detail of ArcGIS web map spec is [here](https://developers.arcgis.com/web-map-specification/)!
+
 ### Operational Layers
 
 - [ ] ArcGISImageServiceVectorLayer
