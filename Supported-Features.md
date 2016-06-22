@@ -24,6 +24,19 @@ The detail of ArcGIS web map spec is [here](https://developers.arcgis.com/web-ma
 
 ### Renderer
 
+- [ ] Predominance
+- [x] Heatmap (There is a subtle differences in rendering between Leaflet.heat and esri/renderers/HeatmapRenderer.)
+- [ ] Temporal
+- [ ] Rotation
+- [ ] Label
+    - [x] Point
+    - [ ] Line
+    - [x] Polygon
+    - [ ] Dynamically reposition
+    - [ ] Styling
+
+##### Candidate to replace with Esri Leaflet Renderers (see [#34](https://github.com/ynunokawa/L.esri.WebMap/issues/34))
+
 - [ ] MarkerSymbol
     - [x] Circle (Simple)
     - [ ] Cross (Simple)
@@ -36,7 +49,6 @@ The detail of ArcGIS web map spec is [here](https://developers.arcgis.com/web-ma
     - [x] Solid (Simple)
     - [ ] Dash (Simple)
 - [x] FillSymbol
-- [x] Heatmap (There is a subtle differences in rendering between Leaflet.heat and esri/renderers/HeatmapRenderer.)
 - [x] ClassBreaks
 - [x] UniqueValue
 - [ ] VisualVariables
@@ -47,19 +59,12 @@ The detail of ArcGIS web map spec is [here](https://developers.arcgis.com/web-ma
     - [x] UniqueValue + Size
     - [x] ClassBreaks + Size
     - [x] Size + Color
-- [ ] Blend
-- [ ] Rotation
-- [ ] Label
-    - [x] Point
-    - [ ] Line
-    - [x] Polygon
-    - [ ] Dynamically reposition
-    - [ ] Styling
+- [ ] LayerOpacity
 
 ### Properties
 
 - [x] Title
-- [x] AllLayers
+- [x] AllLayers (Basemap is index '0' of the array)
 - [x] Bookmarks
 - [x] PortalItem
 
@@ -71,7 +76,6 @@ The detail of ArcGIS web map spec is [here](https://developers.arcgis.com/web-ma
 ### Other
 
 - [x] UnsupportedLayer (You can see it in a console only.)
-- [ ] LayerOpacity
 - [ ] LayerVisibility
     - [x] ON/OFF
     - [ ] Scale
