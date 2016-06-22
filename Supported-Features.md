@@ -1,4 +1,4 @@
-### operationalLayers
+### Operational Layers
 
 - [ ] ArcGISImageServiceVectorLayer
 - [ ] CSV
