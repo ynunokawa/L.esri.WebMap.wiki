@@ -18,7 +18,7 @@ The detail of ArcGIS web map spec is [here](https://developers.arcgis.com/web-ma
 - [ ] WMTS
 - [x] WebTiledLayer
 - [ ] VectorTileLayer
-- [ ] ArcGISStreamLayer
+- [ ] ArcGISStreamLayer (ref [patrickarlt/StreamLayer.js](https://gist.github.com/patrickarlt/7803ac129d8b15d79c72))
 - [ ] ArcGISTiledImageServiceLayer
 - [x] ArcGISTiledMapServiceLayer
 
