@@ -6,7 +6,7 @@ The detail of ArcGIS web map spec is [here](https://developers.arcgis.com/web-ma
 - [ ] CSV
 - [ ] ArcGISFeatureLayer
     - [x] FeatureService
-    - [ ] FeatureCollection
+    - [ ] FeatureCollection (see [#34](https://github.com/ynunokawa/L.esri.WebMap/issues/34))
         - [x] Point
         - [ ] Line
         - [ ] Polygon
