@@ -24,44 +24,42 @@ The detail of ArcGIS web map spec is [here](https://developers.arcgis.com/web-ma
 
 ### Renderer
 
-- [ ] Predominance
 - [x] Heatmap (There is a subtle differences in rendering between Leaflet.heat and esri/renderers/HeatmapRenderer.)
     - using [Esri Leaflet Heatmap Feature Layer](https://github.com/Esri/esri-leaflet-heatmap-feature-layer) and [Leaflet.heat](https://github.com/Leaflet/Leaflet.heat)
 - [ ] Temporal
-- [ ] Rotation
 - [ ] Label
     - [x] Point
-    - [ ] Line
+    - [x] Line
     - [x] Polygon
     - [ ] Dynamically reposition
     - [ ] Styling
 
-##### The below will be replaced with Esri Leaflet Renderers (see [#34](https://github.com/ynunokawa/L.esri.WebMap/issues/34))
+##### The below features depend on [Esri Leaflet Renderers](https://github.com/Esri/esri-leaflet-renderers#limitations) (see [#34](https://github.com/ynunokawa/L.esri.WebMap/issues/34))
 
-- [ ] MarkerSymbol
-    - [x] Circle (Simple)
-        - using [Leaflet.VectorIcon](https://github.com/muxlab/Leaflet.VectorIcon)
-    - [ ] Cross (Simple)
-    - [ ] Diamond (Simple)
-    - [ ] Path (Simple)
-    - [ ] Square (Simple)
-    - [ ] X (Simple)
-    - [x] Picture
-- [ ] LineSymbol
-    - [x] Solid (Simple)
-    - [ ] Dash (Simple)
-- [x] FillSymbol
+- [x] MarkerSymbol
+    - [x] Circle
+    - [x] Cross
+    - [x] Diamond
+    - [x] Square
+    - [x] X
+    - [x] Picture (Base64)
+- [x] LineSymbol
+    - [x] Solid
+    - [x] Dash
+- [ ] FillSymbol
+    - [x] Solid
+    - [ ] Picture
+- [ ] TextSymbol
+- [ ] Rotation
+- [x] Simple
 - [x] ClassBreaks
 - [x] UniqueValue
 - [ ] VisualVariables
-    - [x] Size (Point)
-    - [x] Size (Line)
-    - [ ] Size (Polygon)
+    - [x] Size
     - [x] Color
-    - [x] UniqueValue + Size
-    - [x] ClassBreaks + Size
-    - [x] Size + Color
-- [ ] LayerOpacity
+    - [ ] Opacity
+- [ ] Predominance
+- [x] LayerOpacity
 
 ### Properties
 
