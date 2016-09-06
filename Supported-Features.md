@@ -3,7 +3,7 @@ The detail of ArcGIS web map spec is [here](https://developers.arcgis.com/web-ma
 ### Operational Layers
 
 - [ ] ArcGISImageServiceVectorLayer
-- [ ] CSV
+- [x] CSV
 - [ ] ArcGISFeatureLayer
     - [x] FeatureService
     - [ ] FeatureCollection (see [#34](https://github.com/ynunokawa/L.esri.WebMap/issues/34))
@@ -90,4 +90,4 @@ The detail of ArcGIS web map spec is [here](https://developers.arcgis.com/web-ma
     - [ ] Date (UNIX -> UTC)
 - [ ] Table
 - [ ] Time Slider
-- [ ] Token
+- [x] Token
