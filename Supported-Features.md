@@ -6,13 +6,13 @@ The detail of ArcGIS web map spec is [here](https://developers.arcgis.com/web-ma
 - [x] CSV
 - [ ] ArcGISFeatureLayer
     - [x] FeatureService
-    - [ ] FeatureCollection (see [#34](https://github.com/ynunokawa/L.esri.WebMap/issues/34))
+    - [x] FeatureCollection (see [#34](https://github.com/ynunokawa/L.esri.WebMap/issues/34))
         - [x] Point
-        - [ ] Line
-        - [ ] Polygon
+        - [x] Line
+        - [x] Polygon
 - [ ] GeoRSS
 - [x] ArcGISImageServiceLayer
-- [ ] KML
+- [x] KML
 - [x] ArcGISMapServiceLayer
 - [ ] WMS
 - [ ] WMTS
@@ -91,3 +91,4 @@ The detail of ArcGIS web map spec is [here](https://developers.arcgis.com/web-ma
 - [ ] Table
 - [ ] Time Slider
 - [x] Token
+- [ ] Non-Mercator Projections
