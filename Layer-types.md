@@ -13,3 +13,4 @@
 | ArcGIS Tiled Map Service Layer | `'ArcGISTiledMapServiceLayer'` | `'TML'` | `L.esri.TiledMapLayer` |
 | Heatmap Layer | `'ArcGISFeatureLayer'` | `'HL'` | `L.esri.Heat.heatmapFeatureLayer` |
 | Web Tiled Layer | `'WebTiledLayer'` | `'TL'` | `L.TileLayer` |
+| WMTS | `'WebTiledLayer'` | `'TL'` | `L.TileLayer` |
