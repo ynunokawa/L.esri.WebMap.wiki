@@ -15,7 +15,7 @@ The detail of ArcGIS web map spec is [here](https://developers.arcgis.com/web-ma
 - [x] KML
 - [x] ArcGISMapServiceLayer
 - [ ] WMS
-- [ ] WMTS
+- [x] WMTS
 - [x] WebTiledLayer
 - [ ] VectorTileLayer (ref [Esri/esri-leaflet-vector-basemap-poc](https://github.com/Esri/esri-leaflet-vector-basemap-poc))
 - [ ] ArcGISStreamLayer (ref [rowanwins/esri-leaflet-socket](https://github.com/rowanwins/esri-leaflet-socket))
