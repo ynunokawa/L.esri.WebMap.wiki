@@ -14,3 +14,4 @@
 | Heatmap Layer | `'ArcGISFeatureLayer'` | `'HL'` | `L.esri.Heat.heatmapFeatureLayer` |
 | Web Tiled Layer | `'WebTiledLayer'` | `'TL'` | `L.TileLayer` |
 | WMTS | `'WebTiledLayer'` | `'TL'` | `L.TileLayer` |
+| WMS | `'WMS'` | `'WMS'` | `L.TileLayer.wms` |
