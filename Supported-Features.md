@@ -29,7 +29,7 @@ The detail of ArcGIS web map spec is [here](https://developers.arcgis.com/web-ma
 - [ ] Temporal
 - [ ] Label
     - [x] Point
-    - [x] Line
+    - [x] Line (it should be improved with [Leaflet.TextPath](https://github.com/makinacorpus/Leaflet.TextPath/blob/gh-pages/leaflet.textpath.js))
     - [x] Polygon
     - [ ] Dynamically reposition
     - [ ] Styling
