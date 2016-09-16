@@ -91,5 +91,7 @@ The detail of ArcGIS web map spec is [here](https://developers.arcgis.com/web-ma
 - [ ] Table
 - [ ] Legend (ref [w8r/esri-leaflet-legend](https://github.com/w8r/esri-leaflet-legend))
 - [ ] Time Slider
-- [x] Token
+- [ ] Token
+    - [x] Map
+    - [ ] Layers
 - [ ] Non-Mercator Projections
