@@ -18,6 +18,8 @@ The detail of ArcGIS web map spec is [here](https://developers.arcgis.com/web-ma
 - [x] WMTS
 - [x] WebTiledLayer
 - [ ] VectorTileLayer (ref [Esri/esri-leaflet-vector](https://github.com/Esri/esri-leaflet-vector))
+    - [ ] Esri Vector Basemaps
+    - [ ] Others
 - [ ] ArcGISStreamLayer (ref [rowanwins/esri-leaflet-socket](https://github.com/rowanwins/esri-leaflet-socket))
 - [ ] ArcGISTiledImageServiceLayer
 - [x] ArcGISTiledMapServiceLayer
