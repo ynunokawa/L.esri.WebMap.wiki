@@ -90,10 +90,15 @@ The detail of ArcGIS web map spec is [here](https://developers.arcgis.com/web-ma
     - [ ] Media
     - [ ] Attachments
     - [ ] Date (UNIX -> UTC)
-- [ ] Table
-- [ ] Legend (ref [w8r/esri-leaflet-legend](https://github.com/w8r/esri-leaflet-legend))
-- [ ] Time Slider
 - [ ] Token
     - [x] Map
     - [ ] Layers
 - [ ] Non-Mercator Projections
+
+### UI Components
+
+They may be created as React Components in [react-webmap](https://github.com/ynunokawa/react-webmap) repo.
+
+- [ ] Table
+- [ ] Legend (ref [w8r/esri-leaflet-legend](https://github.com/w8r/esri-leaflet-legend))
+- [ ] Time Slider
